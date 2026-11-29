@@ -14,7 +14,7 @@
 
 ## Current Job Listings (89)
 
-_Generated: 2026-11-29T12:03:46.251Z_
+_Generated: 2026-11-29T15:12:32.694Z_
 
 ### Reprezentant Vânzări Decathlon Băneasa
 
