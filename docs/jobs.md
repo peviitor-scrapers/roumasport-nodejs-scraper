@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, B-DUL IULIU MANIU, NR.546-560, BL.CORP 2 |
 | Website | [https://www.decathlon.ro](https://www.decathlon.ro) |
 | Careers | [https://cariere.decathlon.ro/](https://cariere.decathlon.ro/) |
-| Last Scraped | 2026-12-08 |
+| Last Scraped | 2026-12-09 |
 
-## Current Job Listings (88)
+## Current Job Listings (89)
 
-_Generated: 2026-12-08T17:46:08.723Z_
+_Generated: 2026-12-09T20:04:45.846Z_
 
 ### Reprezentant Vânzări Decathlon Băneasa
 
@@ -413,6 +413,13 @@ _Generated: 2026-12-08T17:46:08.723Z_
 - **URL:** [https://cariere.decathlon.ro/jobs/tehnician-reparatii-biciclete-decathlon-iuliu-maniu-cdPP](https://cariere.decathlon.ro/jobs/tehnician-reparatii-biciclete-decathlon-iuliu-maniu-cdPP)
 - **Work Mode:** on-site
 - **Location:** Bucuresti
+- **Status:** scraped
+
+### Tehnician reparații biciclete Decathlon Brașov
+
+- **URL:** [https://cariere.decathlon.ro/jobs/tehnician-reparatii-biciclete-decathlon-brasov-cdPT](https://cariere.decathlon.ro/jobs/tehnician-reparatii-biciclete-decathlon-brasov-cdPT)
+- **Work Mode:** on-site
+- **Location:** Brasov
 - **Status:** scraped
 
 ### Tehnician reparații biciclete Decathlon Ploiești
