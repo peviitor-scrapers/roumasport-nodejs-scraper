@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, B-DUL IULIU MANIU, NR.546-560, BL.CORP 2 |
 | Website | [https://www.decathlon.ro](https://www.decathlon.ro) |
 | Careers | [https://cariere.decathlon.ro/](https://cariere.decathlon.ro/) |
-| Last Scraped | 2026-12-14 |
+| Last Scraped | 2026-12-15 |
 
-## Current Job Listings (87)
+## Current Job Listings (88)
 
-_Generated: 2026-12-14T18:13:32.075Z_
+_Generated: 2026-12-15T00:45:50.915Z_
 
 ### Reprezentant Vânzări Decathlon Băneasa
 
@@ -42,6 +42,13 @@ _Generated: 2026-12-14T18:13:32.075Z_
 - **URL:** [https://cariere.decathlon.ro/jobs/manager-departament-decathlon-bacau-cdOU](https://cariere.decathlon.ro/jobs/manager-departament-decathlon-bacau-cdOU)
 - **Work Mode:** on-site
 - **Location:** România
+- **Status:** scraped
+
+### Manager Departament Decathlon Băneasa
+
+- **URL:** [https://cariere.decathlon.ro/jobs/manager-departament-decathlon-baneasa-cdOV](https://cariere.decathlon.ro/jobs/manager-departament-decathlon-baneasa-cdOV)
+- **Work Mode:** on-site
+- **Location:** Bucuresti
 - **Status:** scraped
 
 ### Manager Departament Decathlon Berceni
