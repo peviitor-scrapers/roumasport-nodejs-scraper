@@ -12,9 +12,9 @@
 | Careers | [https://cariere.decathlon.ro/](https://cariere.decathlon.ro/) |
 | Last Scraped | 2026-12-16 |
 
-## Current Job Listings (88)
+## Current Job Listings (86)
 
-_Generated: 2026-12-16T01:58:06.845Z_
+_Generated: 2026-12-16T16:46:39.024Z_
 
 ### Reprezentant Vânzări Decathlon Băneasa
 
@@ -42,13 +42,6 @@ _Generated: 2026-12-16T01:58:06.845Z_
 - **URL:** [https://cariere.decathlon.ro/jobs/manager-departament-decathlon-bacau-cdOU](https://cariere.decathlon.ro/jobs/manager-departament-decathlon-bacau-cdOU)
 - **Work Mode:** on-site
 - **Location:** România
-- **Status:** scraped
-
-### Manager Departament Decathlon Băneasa
-
-- **URL:** [https://cariere.decathlon.ro/jobs/manager-departament-decathlon-baneasa-cdOV](https://cariere.decathlon.ro/jobs/manager-departament-decathlon-baneasa-cdOV)
-- **Work Mode:** on-site
-- **Location:** Bucuresti
 - **Status:** scraped
 
 ### Manager Departament Decathlon Berceni
@@ -530,13 +523,6 @@ _Generated: 2026-12-16T01:58:06.845Z_
 ### Consilier Servicii Clienți Decathlon Cluj Napoca
 
 - **URL:** [https://cariere.decathlon.ro/jobs/consilier-servicii-clienti-decathlon-cluj-napoca-cdQM](https://cariere.decathlon.ro/jobs/consilier-servicii-clienti-decathlon-cluj-napoca-cdQM)
-- **Work Mode:** on-site
-- **Location:** România
-- **Status:** scraped
-
-### Tehnician reparații biciclete Decathlon Craiova
-
-- **URL:** [https://cariere.decathlon.ro/jobs/tehnician-reparatii-biciclete-decathlon-craiova-cdQV](https://cariere.decathlon.ro/jobs/tehnician-reparatii-biciclete-decathlon-craiova-cdQV)
 - **Work Mode:** on-site
 - **Location:** România
 - **Status:** scraped
