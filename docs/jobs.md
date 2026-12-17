@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, B-DUL IULIU MANIU, NR.546-560, BL.CORP 2 |
 | Website | [https://www.decathlon.ro](https://www.decathlon.ro) |
 | Careers | [https://cariere.decathlon.ro/](https://cariere.decathlon.ro/) |
-| Last Scraped | 2026-12-16 |
+| Last Scraped | 2026-12-17 |
 
 ## Current Job Listings (86)
 
-_Generated: 2026-12-16T16:46:39.024Z_
+_Generated: 2026-12-17T12:30:10.858Z_
 
 ### Reprezentant Vânzări Decathlon Băneasa
 
@@ -42,6 +42,13 @@ _Generated: 2026-12-16T16:46:39.024Z_
 - **URL:** [https://cariere.decathlon.ro/jobs/manager-departament-decathlon-bacau-cdOU](https://cariere.decathlon.ro/jobs/manager-departament-decathlon-bacau-cdOU)
 - **Work Mode:** on-site
 - **Location:** România
+- **Status:** scraped
+
+### Manager Departament Decathlon Băneasa
+
+- **URL:** [https://cariere.decathlon.ro/jobs/manager-departament-decathlon-baneasa-cdOV](https://cariere.decathlon.ro/jobs/manager-departament-decathlon-baneasa-cdOV)
+- **Work Mode:** on-site
+- **Location:** Bucuresti
 - **Status:** scraped
 
 ### Manager Departament Decathlon Berceni
@@ -602,13 +609,6 @@ _Generated: 2026-12-16T16:46:39.024Z_
 - **URL:** [https://cariere.decathlon.ro/jobs/manager-operatiuni-decathlon-braila-clCn](https://cariere.decathlon.ro/jobs/manager-operatiuni-decathlon-braila-clCn)
 - **Work Mode:** on-site
 - **Location:** Braila
-- **Status:** scraped
-
-### Manager Operațiuni Decathlon Buzau
-
-- **URL:** [https://cariere.decathlon.ro/jobs/manager-operatiuni-decathlon-buzau-clDt](https://cariere.decathlon.ro/jobs/manager-operatiuni-decathlon-buzau-clDt)
-- **Work Mode:** on-site
-- **Location:** Buzau
 - **Status:** scraped
 
 ### Tehnician reparații biciclete Decathlon Pantelimon
