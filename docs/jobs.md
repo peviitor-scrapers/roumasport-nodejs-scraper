@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, B-DUL IULIU MANIU, NR.546-560, BL.CORP 2 |
 | Website | [https://www.decathlon.ro](https://www.decathlon.ro) |
 | Careers | [https://cariere.decathlon.ro/](https://cariere.decathlon.ro/) |
-| Last Scraped | 2026-12-17 |
+| Last Scraped | 2026-12-18 |
 
-## Current Job Listings (86)
+## Current Job Listings (84)
 
-_Generated: 2026-12-17T12:30:10.858Z_
+_Generated: 2026-12-18T12:05:25.485Z_
 
 ### Reprezentant Vânzări Decathlon Băneasa
 
@@ -369,20 +369,6 @@ _Generated: 2026-12-17T12:30:10.858Z_
 ### Manager Departament Decathlon Târgu Mureș
 
 - **URL:** [https://cariere.decathlon.ro/jobs/manager-departament-decathlon-targu-mures-cdPH](https://cariere.decathlon.ro/jobs/manager-departament-decathlon-targu-mures-cdPH)
-- **Work Mode:** on-site
-- **Location:** România
-- **Status:** scraped
-
-### Reprezentant Vânzări Decathlon Timișoara
-
-- **URL:** [https://cariere.decathlon.ro/jobs/reprezentant-vanzari-decathlon-timisoara-cdPI](https://cariere.decathlon.ro/jobs/reprezentant-vanzari-decathlon-timisoara-cdPI)
-- **Work Mode:** on-site
-- **Location:** România
-- **Status:** scraped
-
-### Manager Departament Decathlon Timișoara
-
-- **URL:** [https://cariere.decathlon.ro/jobs/manager-departament-decathlon-timisoara-cdPJ](https://cariere.decathlon.ro/jobs/manager-departament-decathlon-timisoara-cdPJ)
 - **Work Mode:** on-site
 - **Location:** România
 - **Status:** scraped
