@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, B-DUL IULIU MANIU, NR.546-560, BL.CORP 2 |
 | Website | [https://www.decathlon.ro](https://www.decathlon.ro) |
 | Careers | [https://cariere.decathlon.ro/](https://cariere.decathlon.ro/) |
-| Last Scraped | 2026-12-18 |
+| Last Scraped | 2026-12-19 |
 
-## Current Job Listings (84)
+## Current Job Listings (83)
 
-_Generated: 2026-12-18T12:05:25.485Z_
+_Generated: 2026-12-19T11:34:58.489Z_
 
 ### Reprezentant Vânzări Decathlon Băneasa
 
@@ -588,13 +588,6 @@ _Generated: 2026-12-18T12:05:25.485Z_
 - **URL:** [https://cariere.decathlon.ro/jobs/manager-departament-decathlon-pantelimon-ck3m](https://cariere.decathlon.ro/jobs/manager-departament-decathlon-pantelimon-ck3m)
 - **Work Mode:** on-site
 - **Location:** Bucuresti
-- **Status:** scraped
-
-### Manager Operațiuni Decathlon Braila
-
-- **URL:** [https://cariere.decathlon.ro/jobs/manager-operatiuni-decathlon-braila-clCn](https://cariere.decathlon.ro/jobs/manager-operatiuni-decathlon-braila-clCn)
-- **Work Mode:** on-site
-- **Location:** Braila
 - **Status:** scraped
 
 ### Tehnician reparații biciclete Decathlon Pantelimon
