@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, B-DUL IULIU MANIU, NR.546-560, BL.CORP 2 |
 | Website | [https://www.decathlon.ro](https://www.decathlon.ro) |
 | Careers | [https://cariere.decathlon.ro/](https://cariere.decathlon.ro/) |
-| Last Scraped | 2026-12-21 |
+| Last Scraped | 2026-12-22 |
 
-## Current Job Listings (83)
+## Current Job Listings (84)
 
-_Generated: 2026-12-21T14:26:30.912Z_
+_Generated: 2026-12-22T13:36:05.368Z_
 
 ### Reprezentant Vânzări Decathlon Băneasa
 
@@ -595,4 +595,11 @@ _Generated: 2026-12-21T14:26:30.912Z_
 - **URL:** [https://cariere.decathlon.ro/jobs/tehnician-reparatii-biciclete-decathlon-pantelimon-clER](https://cariere.decathlon.ro/jobs/tehnician-reparatii-biciclete-decathlon-pantelimon-clER)
 - **Work Mode:** on-site
 - **Location:** Bucuresti
+- **Status:** scraped
+
+### Specialist administrare personal
+
+- **URL:** [https://cariere.decathlon.ro/jobs/specialist-administrare-personal-cmOM](https://cariere.decathlon.ro/jobs/specialist-administrare-personal-cmOM)
+- **Work Mode:** on-site
+- **Location:** Constanta
 - **Status:** scraped
