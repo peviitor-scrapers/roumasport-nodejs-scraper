@@ -7,14 +7,14 @@
 | CIF | 23727785 |
 | Brand | Decathlon |
 | Status | activ |
-| Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, B-DUL IULIU MANIU, NR.546-560, BL.CORP 2 |
+| Location | Bucuresti |
 | Website | [https://www.decathlon.ro](https://www.decathlon.ro) |
 | Careers | [https://cariere.decathlon.ro/](https://cariere.decathlon.ro/) |
-| Last Scraped | 2026-12-23 |
+| Last Scraped | 2026-12-24 |
 
 ## Current Job Listings (84)
 
-_Generated: 2026-12-23T13:12:40.002Z_
+_Generated: 2026-12-24T13:21:58.737Z_
 
 ### Reprezentant Vânzări Decathlon Băneasa
 
