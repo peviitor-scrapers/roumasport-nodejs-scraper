@@ -3,6 +3,7 @@ import fetch from 'node-fetch';
 
 import companyConfig from '../../scraper/config/company.js';
 import scraperConfig from '../../scraper/config/scraper.js';
+import { withUpstreamRetry } from '../helpers/upstream-retry.js';
 
 const API_BASE = 'https://api.peviitor.ro/v1';
 
@@ -115,12 +116,12 @@ describe('E2E: Full Scraping Pipeline', () => {
     });
 
     itIfCompanyData('finds the company via CUIScan/CUIFirma', async () => {
-      const results = await anaf.searchCompany(COMPANY_NAME);
+      const results = await withUpstreamRetry(() => anaf.searchCompany(COMPANY_NAME));
       const match = results.find(c => c.cui.toString() === TEST_CIF);
       expect(match).toBeDefined();
-      const data = await anaf.getCompanyFromANAF(TEST_CIF);
+      const data = await withUpstreamRetry(() => anaf.getCompanyFromANAF(TEST_CIF));
       expect(data.name).toBeTruthy();
-    }, 30000);
+    }, 240000);
 
     itIfApi('runs full validation', async () => {
       const result = await company.validateAndGetCompany();
