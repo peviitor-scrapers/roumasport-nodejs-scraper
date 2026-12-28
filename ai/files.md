@@ -29,7 +29,7 @@
 | File | Description |
 |------|-------------|
 | `tests/company.json` | Example shape of the `tmp/company.json` cache. Kept as a reference only — **not loaded by any test**. Jest config and test scripts live in the root `package.json`. |
-| `tests/validate-company-jobs.js` | **Company-specific validator (used by CI).** Modes: `--head` (default), `--content`, `--browser`. Called nightly by `tests.yml` and manually via `job-deep-validate.yml`. Supports `--dry-run`, `--delete` and `--timeout`. |
+| `tests/validate-company-jobs.js` | **Company-specific validator (used by CI).** Modes: `--head` (default), `--content`, `--browser`. Called nightly by `tests.yml` and manually via `job-deep-validate.yml`. Supports `--dry-run`, `--delete` and `--timeout`. Deletes only on HTTP 404/410 or an expired message; blocked or failed checks keep the job (`tests/helpers/check-verdict.js`). |
 | `tests/unit/index.test.js` | Unit tests for index.js - slugify, parseDeadline, matchSitemapUrl, parseListing, mapToJobModel, transformJobsForSOLR |
 | `tests/unit/company.test.js` | Unit tests for company.js - getCompanyBrand, validateAndGetCompany, fallback caching |
 | `tests/unit/api.test.js` | Unit tests for api.js - query, upsert, delete, HTTP error handling |
