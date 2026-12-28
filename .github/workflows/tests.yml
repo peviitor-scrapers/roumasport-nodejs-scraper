@@ -268,7 +268,9 @@ jobs:
           retention-days: 30
 
       - name: Push test results to docs/
-        if: always()
+        # Never on pull requests: HEAD is the PR merge commit there, so the push
+        # below would put unmerged PR code on main.
+        if: always() && github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
